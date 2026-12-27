@@ -1,0 +1,97 @@
+{
+    "geode": "6.2.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "homemade.icon-gore",
+    "name": "Icon Gore",
+    "version": "v3.0.0",
+    "developer": "homemade",
+    "description": "Hazards wound your icon and tear it open until it dies.",
+    "resources": {
+        "files": [
+            "resources/*.ogg",
+            "resources/*.png"
+        ]
+    },
+    "settings": {
+        "enabled": {
+            "type": "bool",
+            "name": "Enable gore",
+            "default": true,
+            "description": "Applies the next time you open a level."
+        },
+        "blood-color": {
+            "type": "color",
+            "name": "Blood color",
+            "default": "#6e0710"
+        },
+        "blood-amount": {
+            "type": "int",
+            "name": "Blood amount (%)",
+            "default": 100,
+            "min": 25,
+            "max": 300
+        },
+        "impale": {
+            "type": "bool",
+            "name": "Stick on spikes",
+            "default": true
+        },
+        "explode-chance": {
+            "type": "int",
+            "name": "Cube explode chance on spikes (%)",
+            "default": 50,
+            "min": 0,
+            "max": 100
+        },
+        "screen-fx": {
+            "type": "bool",
+            "name": "Gray death screen and heartbeat",
+            "default": true
+        },
+        "sound": {
+            "type": "bool",
+            "name": "Sounds",
+            "default": true
+        },
+        "keep-stains": {
+            "type": "bool",
+            "name": "Keep stains between attempts",
+            "default": false
+        },
+        "respawn-time": {
+            "type": "float",
+            "name": "Respawn time (s)",
+            "default": 1.5,
+            "min": 0.5,
+            "max": 5.0
+        },
+        "crash-respawn-time": {
+            "type": "float",
+            "name": "Crash respawn time (s)",
+            "default": 3.0,
+            "min": 1.0,
+            "max": 6.0
+        },
+        "survive-hits": {
+            "type": "bool",
+            "name": "Survive spike and saw hits",
+            "description": "Runs where you survive a hit are treated as test mode.",
+            "default": true
+        },
+        "hits-to-die": {
+            "type": "int",
+            "name": "Hits to die",
+            "default": 6,
+            "min": 2,
+            "max": 20
+        },
+        "graze-cuts": {
+            "type": "bool",
+            "name": "Small cuts on near misses",
+            "default": false
+        }
+    }
+}
